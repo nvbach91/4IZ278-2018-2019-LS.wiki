@@ -26,3 +26,4 @@ sirotčinec, ...).
   - Zaveďte si záznam všech aktivit v projektu.
   - Meeting alespoň jednou týdně.
 - Pokud nebudete chtít/stíhat chodit na cvika, podívejte se na video tutoriály na YouTube doma a skutečně si to vlastními prsty vyzkoušejte.
+- Další požadavky viz stránky předmětu: [http://4iz278.github.io/zakonceni/aplikace/](http://4iz278.github.io/zakonceni/aplikace/)
