@@ -18,6 +18,8 @@ sirotčinec, ...).
   - Analýza publikačních propojených dat.
   - Annotace textu s použitím NLP + sémantických technologií, např. [https://www.dbpedia-spotlight.org/demo/](https://www.dbpedia-spotlight.org/demo/)
 - Semestrálka musí být vypracována bez jakýchkoliv šablon (vyjma frameworků), tj. veškeré funkcionality musí být naimplementovány jeho řešiteli.
+- Implementační jazyk projektu bude PHP
+- Databáze může být MySQL nebo MongoDB.
 - Doporučení pro práci ve dvojicích:
   - Nadefinujte si seznam funkčních požadavků a celkovou architekturu projektu.
   - Rozdělte si mezi sebou tasky a deadliny a pokuste se je dodržet.
