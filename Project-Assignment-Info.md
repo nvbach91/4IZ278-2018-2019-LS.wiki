@@ -18,12 +18,20 @@ sirotčinec, ...).
   - Analýza publikačních propojených dat.
   - Annotace textu s použitím NLP + sémantických technologií, např. [https://www.dbpedia-spotlight.org/demo/](https://www.dbpedia-spotlight.org/demo/)
 - Semestrálka musí být vypracována bez jakýchkoliv šablon (vyjma frameworků), tj. veškeré funkcionality musí být naimplementovány jeho řešiteli.
-- Implementační jazyk projektu bude PHP
-- Databáze může být MySQL nebo MongoDB.
 - Doporučení pro práci ve dvojicích:
   - Nadefinujte si seznam funkčních požadavků a celkovou architekturu projektu.
   - Rozdělte si mezi sebou tasky a deadliny a pokuste se je dodržet.
   - Zaveďte si záznam všech aktivit v projektu.
   - Meeting alespoň jednou týdně.
 - Pokud nebudete chtít/stíhat chodit na cvika, podívejte se na video tutoriály na YouTube doma a skutečně si to vlastními prsty vyzkoušejte.
-- Další požadavky viz stránky předmětu: [http://4iz278.github.io/zakonceni/aplikace/](http://4iz278.github.io/zakonceni/aplikace/)
+- Základní požadavky semestrálky viz stránky předmětu: [http://4iz278.github.io/zakonceni/aplikace/](http://4iz278.github.io/zakonceni/aplikace/)
+- Základní technické a funkční požadavky:
+  - Implementační jazyk projektu bude PHP
+  - Databáze bude MySQL
+  - Projekt musí být napsán s OOP přístupem (objektové programování)
+  - Lze používat frameworky a knihovny (např. ke tvorbě REST API, routování, ...)
+  - Vhodná implementace návrhového vzoru
+  - Implementace uživatelských účtů (autentizace)
+  - CRUD operace
+  - Implementace posílání e-mailu
+  - SEO URL
