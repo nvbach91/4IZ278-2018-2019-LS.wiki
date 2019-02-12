@@ -7,8 +7,8 @@
   - **Nabídky nemovitostí** (realitní kancelář, pronájmy),
   - **Plánování schůzek** (lékařské konzultace, kadeřnictví, bankovní poradce, psychoterapeuti, ...),
   - **Vyhledávání místních služeb** (restaurace, obchody, kadeřnictví, hotely, doprava, posilovny, ...),
-  - **Dobročinné aktivity** (podpora chudoby, nezaměstnanosti, živelná pohromy, bezdomovectví, 
-sirotčinec, ...).
+  - **Dobročinné aktivity** (podpora chudoby, nezaměstnanosti, přírodní katastrofy, bezdomovectví, 
+sirotčince, ...).
   - **Sledování politických událostí** (podle státu) v podobě fóra nebo příspěvků.
   - ... koho něco dalšího napadne dejte mi vědět
 - Doporučená "vědečtější" témata za bonus:
