@@ -30,7 +30,7 @@ sirotčince, ...).
   - Databáze bude MySQL
   - Projekt musí být napsán s OOP přístupem (objektové programování)
   - Projekt lze koncipovat jako RESTful API + samostatný frontend
-  - Lze používat frameworky a knihovny (např. ke tvorbě REST API, routování, ...)
+  - Lze používat frameworky, nástroje a knihovny jako Nette, Laravel, composer, ... (např. ke tvorbě REST API, routování, ...)
   - Vhodná implementace návrhového vzoru
   - Implementace uživatelských účtů a autentizace
   - CRUD operace
