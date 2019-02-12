@@ -2,21 +2,21 @@
 - Semestrálky vypracujte ve dvojicích. Složení týmu zašlete nejpozději do konce třetího cvičení.
 - Podrobný popis návrhu projektu zašlete do konce 10. cvičení.
 - Doporučená "komerčnější" témata:
-  - E-shop (elektro, výpočetní technika, stavebniny, zahradnictví, knihkupectví, hudebniny, sportovní pomůcky, nábytek, oblečení, ...),
-  - Vstupenky na veřejné události (koncerty, divadla, semináře, konference, festivaly, zápasy, ...),
-  - Nabídky nemovitostí (realitní kancelář, pronájmy),
-  - Plánování schůzek (lékařské konzultace, kadeřnictví, bankovní poradce, psychoterapeuti, ...),
-  - Vyhledávání místních služeb (restaurace, obchody, kadeřnictví, hotely, doprava, posilovny, ...),
-  - Dobročinné aktivity (podpora chudoby, nezaměstnanosti, živelná pohromy, bezdomovectví, 
+  - **E-shop** (auta, elektro, výpočetní technika, stavebniny, zahradnictví, knihkupectví, hudebniny, sportovní pomůcky, nábytek, oblečení, ...),
+  - **Prodej vstupenek na veřejné události** (koncerty, divadla, semináře, konference, festivaly, zápasy, ...),
+  - **Nabídky nemovitostí** (realitní kancelář, pronájmy),
+  - **Plánování schůzek** (lékařské konzultace, kadeřnictví, bankovní poradce, psychoterapeuti, ...),
+  - **Vyhledávání místních služeb** (restaurace, obchody, kadeřnictví, hotely, doprava, posilovny, ...),
+  - **Dobročinné aktivity** (podpora chudoby, nezaměstnanosti, živelná pohromy, bezdomovectví, 
 sirotčinec, ...).
-  - Sledování politických událostí (podle státu) v podobě fóra nebo příspěvků.
+  - **Sledování politických událostí** (podle státu) v podobě fóra nebo příspěvků.
   - ... koho něco dalšího napadne dejte mi vědět
 - Doporučená "vědečtější" témata za bonus:
-  - Analýza otevřených propojených dat (Linked Open Data) na sémantickém webu. Např. data veřejné správy [https://www.hackujstat.cz/](https://www.hackujstat.cz/).
-  - Znalostní báze založená na otevřených propojených datech, ontologiích, atd.
-  - Analýza virtuálních měn a block chainu.
-  - Analýza publikačních propojených dat.
-  - Annotace textu s použitím NLP + sémantických technologií, např. [https://www.dbpedia-spotlight.org/demo/](https://www.dbpedia-spotlight.org/demo/)
+  - **Analýza otevřených propojených dat (Linked Open Data) na sémantickém webu**. Např. data veřejné správy [https://www.hackujstat.cz/](https://www.hackujstat.cz/).
+  - **Znalostní báze** založená na otevřených propojených datech, ontologiích, atd.
+  - **Analýza virtuálních měn a block chainu**.
+  - **Analýza publikačních propojených dat**.
+  - **Annotace textu s použitím NLP + sémantických technologií**, např. [https://www.dbpedia-spotlight.org/demo/](https://www.dbpedia-spotlight.org/demo/)
 - Semestrálka musí být vypracována bez jakýchkoliv šablon (vyjma frameworků), tj. veškeré funkcionality musí být naimplementovány jeho řešiteli.
 - Doporučení pro práci ve dvojicích:
   - Nadefinujte si seznam funkčních požadavků a celkovou architekturu projektu.
@@ -31,7 +31,7 @@ sirotčinec, ...).
   - Projekt musí být napsán s OOP přístupem (objektové programování)
   - Lze používat frameworky a knihovny (např. ke tvorbě REST API, routování, ...)
   - Vhodná implementace návrhového vzoru
-  - Implementace uživatelských účtů (autentizace)
+  - Implementace uživatelských účtů a autentizace
   - CRUD operace
   - Implementace posílání e-mailu
   - SEO URL
