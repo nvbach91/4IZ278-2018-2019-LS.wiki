@@ -25,3 +25,4 @@ sirotčinec, ...).
   - Rozdělte si mezi sebou tasky a deadliny a pokuste se je dodržet.
   - Zaveďte si záznam všech aktivit v projektu.
   - Meeting alespoň jednou týdně.
+- Pokud nebudete chtít/stíhat chodit na cvika, podívejte se na video tutoriály na YouTube doma a skutečně si to vlastními prsty vyzkoušejte.
