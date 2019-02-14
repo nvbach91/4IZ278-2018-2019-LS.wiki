@@ -1,0 +1,33 @@
+## Nastavení vývojového prostředí v PC učebnách VŠE
+Tento návod Vám pomůže s nastavením vývojového prostředí VS Code + Git v počítačových učebnách VŠE.
+
+
+
+### Návod
+0. Na ploše je složka Programy. V ní si najděte soubor **`\_Menu\Verify application on D\GIT - verify`** a spusťte ho (chvíli to potrvá). Tím u sebe rozchodíte Git.
+1. Stáhněte si **VS Code** v zip distribuci (portable bez instalace) - [https://code.visualstudio.com/Download](https://code.visualstudio.com/Download).
+2. Rozbalte obsah zip souboru do **`D:\Users\XNAME\Programs\vscode\`**.
+3. Vytvořte si odkaz na soubor **`D:\Users\XNAME\Programs\vscode\Code.exe`** a umístěte ho na plochu.
+4. Otevřete VS Code a klikněte na **File > Preferences > Settings**.
+5. Klikněte na tři tečky vpravo nahoře a vyberte **Open settings.json**.
+6. V pravé části vložte následující konfigurační kód a uložte. Tohle slouží k propojení Gitu ve VS Code.
+```js
+{
+    "terminal.integrated.shell.windows": "D:\\Programy\\GIT\\bin\\bash.exe",
+    "git.path": "D:\\Programy\\GIT\\bin\\git.exe"
+}
+```
+7. Ve VSCode si otevřete integrovaný terminál pomocí **Ctrl + `** (to tlačítko **`** je pod **Esc**). Měl by Vám naskočit terminál s barevnými písmeny.
+8. A tím máte vývojové prostředí připravené tak, jak to mají profíci. Tak pojďme psát kódy!
+
+
+
+#### Poznámky: 
+1. Pokud používáte vlastní PC, stáhněte si normálně instalačku VSCode z [https://code.visualstudio.com/download](https://code.visualstudio.com/download).
+2. Pokud používáte vlastní PC, stáhněte si instalačku Git z [https://git-scm.com/downloads](https://git-scm.com/downloads) a nainstalujte Git někam na disk **C:**, a pak je potřeba v tom nastavení nahradit odpovídajícími cestami k těmto souborům takto.
+```js
+{
+    "terminal.integrated.shell.windows": "C:\\cesta\\ke\\slozce gitu\\bin\\bash.exe",
+    "git.path": "C:\\cesta\\ke\\slozce gitu\\bin\\git.exe"
+}
+```
