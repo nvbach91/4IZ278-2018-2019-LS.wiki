@@ -8,6 +8,7 @@
 
 ## Komunikační kanál
 - hlavně přes e-mail nguv03@vse.cz
+- nebo v Pull Request
 
 ## Obsah předmětu + samostudium
 - viz [https://4iz278.github.io](https://4iz278.github.io)
