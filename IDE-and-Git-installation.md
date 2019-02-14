@@ -1,5 +1,5 @@
 ## Nastavení vývojového prostředí v PC učebnách VŠE
-Tento návod Vám pomůže s nastavením vývojového prostředí VS Code + Git v počítačových učebnách VŠE.
+Tento návod Vám pomůže s nastavením vývojového prostředí VS Code + Git v počítačových učebnách VŠE. **Použití Gitu je dobrovolné**
 
 
 
