@@ -1,5 +1,6 @@
-## Obecné info + harmonogram
-- Oficiální stránky předmětu [http://4iz278.github.io/](http://4iz278.github.io/)
+## Obecné info
+- [Oficiální stránky předmětu](http://4iz278.github.io/)
+- [Organizační věci](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/Organizational-Info)
 
 ## Návody
 - [IDE and Git installation](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/IDE-and-Git-installation)
