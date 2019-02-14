@@ -18,8 +18,6 @@
 - 10b za domácí úkoly, aktivita na cvičeních
 - 50b (min. 25b) za semestrální projekt - webová aplikace v PHP + MySQL + HTML + CSS + JS, viz [zadání](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/Project-Assignment)
 - 40b (min. 20b) za závěrečný test
-Z každé hlavní části je potřeba alespoň polovinu, tj. min. 25b a 20b
-
 
 
 
