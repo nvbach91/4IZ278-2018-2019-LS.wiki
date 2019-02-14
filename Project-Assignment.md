@@ -10,12 +10,18 @@
   - **Dobročinné aktivity** (podpora chudoby, nezaměstnanosti, přírodní katastrofy, bezdomovectví, 
 sirotčince, ...).
   - **Sledování politických událostí** (podle státu) v podobě fóra nebo příspěvků.
+  - **Prodej jízdenek**.
   - ... koho něco dalšího napadne dejte mi vědět
+- Doporučená herní témata:
+  - **Šachy, Go, Xiangqi, Shogi** online
+  - **Lodě** online
+  - ****
 - Doporučená "vědečtější" témata za bonus:
   - **Analýza otevřených propojených dat (Linked Open Data) na sémantickém webu**. Např. data veřejné správy [https://www.hackujstat.cz/](https://www.hackujstat.cz/).
   - **Znalostní báze** založená na otevřených propojených datech, ontologiích, atd.
   - **Analýza virtuálních měn a block chainu**.
   - **Analýza publikačních propojených dat**.
+  - **Analýza dat z Wikidata nebo DBPedia**.
   - **Annotace textu s použitím NLP + sémantických technologií**, např. [https://www.dbpedia-spotlight.org/demo/](https://www.dbpedia-spotlight.org/demo/)
 - Semestrálka musí být vypracována bez jakýchkoliv šablon (vyjma frameworků), tj. veškeré funkcionality musí být naimplementovány jeho řešiteli.
 - Doporučení pro samostatnou práci:
