@@ -17,7 +17,7 @@ Tento návod Vám pomůže s nastavením vývojového prostředí VS Code + Git 
     "git.path": "D:\\Programy\\GIT\\bin\\git.exe"
 }
 ```
-7. Ve VS Code si otevřete integrovaný terminál pomocí **Ctrl + `** (to tlačítko **`** je pod **Esc**). Měl by Vám naskočit terminál s barevnými písmeny.
+7. Ve VS Code si otevřete integrovaný terminál pomocí **Ctrl + `**. Měl by Vám naskočit terminál s barevnými písmeny.
 
 ### Instalace XAMPP
 8. Stáhněte si **XAMPP Portable** [https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/7.2.1/](https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/7.2.1/) (**zip 152.4MB**)
