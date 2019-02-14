@@ -8,14 +8,22 @@
   - **Plánování schůzek** (lékařské konzultace, kadeřnictví, bankovní poradce, psychoterapeuti, ...),
   - **Vyhledávání místních služeb** (restaurace, obchody, kadeřnictví, hotely, doprava, posilovny, ...),
   - **Dobročinné aktivity** (podpora chudoby, nezaměstnanosti, přírodní katastrofy, bezdomovectví, 
-sirotčince, ...).
-  - **Sledování politických událostí** (podle státu) v podobě fóra nebo příspěvků.
-  - **Prodej jízdenek**.
+sirotčince, ...),
+  - **Sledování politických událostí** (podle státu) v podobě fóra nebo příspěvků,
+  - **Prodej jízdenek**,
+  - **Hypoteční banky a pojišťovny**,
+  - **Elektronické bankovnictví**,
   - ... koho něco dalšího napadne dejte mi vědět
 - Doporučená herní témata:
   - **Šachy, Go, Xiangqi, Shogi** online
   - **Lodě** online
-  - ****
+  - **Poker** online
+  - **Sudoku** online
+  - **Monopoly** online
+- Doporučená "techničtější" témata
+  - **Bezpečnostní analýza** - kryptoanalýza, šifrování, hašhování, ...
+  - **Dolování znalostí** z dat,
+  - **Generování a editace životopisů**.
 - Doporučená "vědečtější" témata za bonus:
   - **Analýza otevřených propojených dat (Linked Open Data) na sémantickém webu**. Např. data veřejné správy [https://www.hackujstat.cz/](https://www.hackujstat.cz/).
   - **Znalostní báze** založená na otevřených propojených datech, ontologiích, atd.
