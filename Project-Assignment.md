@@ -1,5 +1,5 @@
 # Info k semestrálkám
-- Semestrálky vypracujte ve dvojicích. Složení týmu zašlete nejpozději do konce třetího cvičení.
+- Semestrálky vypracujte vždy samostatně.
 - Podrobný popis návrhu projektu zašlete do konce 10. cvičení.
 - Doporučená "komerčnější" témata:
   - **E-shop** (auta, elektro, výpočetní technika, stavebniny, zahradnictví, knihkupectví, hudebniny, sportovní pomůcky, nábytek, oblečení, ...),
@@ -18,18 +18,19 @@ sirotčince, ...).
   - **Analýza publikačních propojených dat**.
   - **Annotace textu s použitím NLP + sémantických technologií**, např. [https://www.dbpedia-spotlight.org/demo/](https://www.dbpedia-spotlight.org/demo/)
 - Semestrálka musí být vypracována bez jakýchkoliv šablon (vyjma frameworků), tj. veškeré funkcionality musí být naimplementovány jeho řešiteli.
-- Doporučení pro práci ve dvojicích:
+- Doporučení pro samostatnou práci:
   - Nadefinujte si seznam funkčních požadavků a celkovou architekturu projektu.
-  - Rozdělte si mezi sebou tasky a deadliny a pokuste se je dodržet.
+  - Udělejte rozpad projektu na jednotlivé tasky a deadliny a pokuste se je dodržet.
   - Zaveďte si záznam všech aktivit v projektu.
-  - Meeting alespoň jednou týdně.
+  - Projekt průběžně ukládejte pomocí Gitu
+  - Prokonzultovat projekt se cvičícím alespoň jednou týdně, lze využít možnost komentování v Pull Requestu.
 - Pokud nebudete chtít/stíhat chodit na cvika, podívejte se na video tutoriály na YouTube doma a skutečně si to vlastními prsty vyzkoušejte.
 - Základní požadavky semestrálky viz stránky předmětu: [http://4iz278.github.io/zakonceni/aplikace/](http://4iz278.github.io/zakonceni/aplikace/)
 - Základní technické a funkční požadavky:
   - Implementační jazyk backendu projektu bude PHP
   - Databáze bude MySQL
   - Projekt musí být napsán s OOP přístupem (objektové programování)
-  - Projekt lze koncipovat jako RESTful API + samostatný frontend
+  - Projekt lze koncipovat jako RESTful API + samostatný AJAX frontend
   - Lze používat frameworky, nástroje a knihovny jako Nette, Laravel, composer, ... (např. ke tvorbě REST API, routování, ...)
   - Vhodná implementace návrhového vzoru
   - Implementace uživatelských účtů a autentizace
