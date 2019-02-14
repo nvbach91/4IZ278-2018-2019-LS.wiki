@@ -1,4 +1,4 @@
-# Předmět 4IZ278 - Webové aplikace
+# Předmět 4IZ278 - Webové aplikace, 2018/2019 LS 
 
 ## Obecné info
 - [Oficiální stránky předmětu](http://4iz278.github.io/)
