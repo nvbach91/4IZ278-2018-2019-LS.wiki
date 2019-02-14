@@ -1,6 +1,6 @@
 ## Cvičení
-- 12:45 SB109
-- 14:30 SB103
+- Čtvrtek 12:45 SB109
+- Čtvrtek 14:30 SB103
 
 ## Konzultační hodiny
 - viz [https://insis.vse.cz/auth/lide/clovek.pl?id=115569](https://insis.vse.cz/auth/lide/clovek.pl?id=115569) 
