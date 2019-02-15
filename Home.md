@@ -15,3 +15,4 @@
 
 ## Cvičení
 - [LAB01 2019-02-14 - Legacy of the Code](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/LAB01-20190214)
+- [LAB01 2019-02-21 - Return of the Jedi, I mean Function](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/LAB02-20190221)
