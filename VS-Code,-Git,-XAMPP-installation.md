@@ -1,9 +1,11 @@
 ## Nastavení vývojového prostředí v PC učebnách VŠE
 Tento návod Vám pomůže s nastavením vývojového prostředí VS Code + Git v počítačových učebnách VŠE. **Použití Gitu je dobrovolné**.
 
-### Instalace VS Code
+### Instalace Gitu (Dobrovolné)
 0. Na ploše je složka Programy. V ní si najděte soubor **`\_Menu\Verify application on D\GIT - verify`** a spusťte ho (chvíli to potrvá). Tím u sebe rozchodíte Git.
-1. Stáhněte si **VS Code** v zip distribuci (portable bez instalace) - [https://code.visualstudio.com/Download](https://code.visualstudio.com/Download).
+
+### Instalace VS Code
+1. Stáhněte si **VS Code** v zip distribuci (portable) - [https://code.visualstudio.com/Download](https://code.visualstudio.com/Download).
 2. Rozbalte obsah zip souboru do **`D:\Users\XNAME\Programs\vscode\`**.
 3. Vytvořte si odkaz na soubor **`D:\Users\XNAME\Programs\vscode\Code.exe`** a umístěte ho na plochu.
 4. Otevřete VS Code a klikněte na **File > Preferences > Settings**.
