@@ -8,6 +8,8 @@ Tento návod Vám pomůže s nastavením vývojového prostředí VS Code, webov
 1. Stáhněte si **VS Code** v zip distribuci (portable) - [https://code.visualstudio.com/Download](https://code.visualstudio.com/Download).
 2. Rozbalte obsah zip souboru do **`D:\Users\XNAME\Programs\vscode\`**.
 3. Vytvořte si odkaz na soubor **`D:\Users\XNAME\Programs\vscode\Code.exe`** a umístěte ho na plochu.
+
+### Integrace Gitu ve VS Code (Dobrovolné)
 4. Otevřete VS Code a klikněte na **File > Preferences > Settings**.
 5. Klikněte na tři tečky vpravo nahoře a vyberte **Open settings.json**.
 6. V pravé části vložte následující konfigurační kód a uložte. Tohle slouží k propojení Gitu ve VS Code.
