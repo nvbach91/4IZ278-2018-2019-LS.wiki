@@ -7,6 +7,7 @@
 ## Návody
 - [VS Code, Git, XAMPP installation](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/VS-Code,-Git,-XAMPP-installation)
 - [Hot reload](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/Hot-reload)
+- [eso.vse.cz](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/eso.vse.cz)
 - [How to Git the princess](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/Git-the-princess)
 
 ## Informace k semestrálkám
