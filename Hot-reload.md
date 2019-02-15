@@ -2,4 +2,14 @@
 
 abychom nemuseli pokaždé mačkat F5, nastavíme skript, který to udělá za nás.
 
-1. 
+1. Stáhněte si tento soubor https://github.com/felippe-regazio/php-hot-reloader/blob/master/hotreloader.php do složky **`D:\Users\nguv03\Programs\xampp\htdocs`**. Otevřete ho v textovém editoru a připište na konec php tagu následující kód 
+```php
+$reloader = new HotReloader(); 
+$reloader->init();
+```
+2. Ve Vaších php zdrojácích vložte tento kód na konec `<body>`
+```php
+<?php require "../hotreloader.php"; ?>
+``` 
+
+
