@@ -1,5 +1,5 @@
 ## Nastavení vývojového prostředí v PC učebnách VŠE
-Tento návod Vám pomůže s nastavením vývojového prostředí VS Code + Git v počítačových učebnách VŠE. **Použití Gitu je dobrovolné**.
+Tento návod Vám pomůže s nastavením vývojového prostředí VS Code, webový server XAMPP a Git v počítačových učebnách VŠE. **Použití Gitu je dobrovolné**.
 
 ### Instalace Gitu (Dobrovolné)
 0. Na ploše je složka Programy. V ní si najděte soubor **`\_Menu\Verify application on D\GIT - verify`** a spusťte ho (chvíli to potrvá). Tím u sebe rozchodíte Git.
