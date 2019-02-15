@@ -23,7 +23,8 @@ Tento návod Vám pomůže s nastavením vývojového prostředí VS Code + Git 
 8. Stáhněte si **XAMPP Portable** [https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/7.2.1/](https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/7.2.1/) (**zip 152.4MB**)
 9. Extrahujte zip soubor na **`D:\Users\XNAME\Programs\xampp\`**
 10. Vytvořte si odkaz na soubor **`D:\Users\XNAME\Programs\xampp\xampp-control.exe`** a dejte ho na plochu.
-
+11. Otevřete XAMPP Control Panel a u **Apache** klikněte na start
+  - Pokud se Vám Apache nespustí, spusťte tento soubor **`D:\Users\XNAME\Programs\xampp\setup_xampp.bat`** a zkuste znovu.
 
 
 #### Poznámky: 
