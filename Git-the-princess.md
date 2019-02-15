@@ -5,7 +5,7 @@ Tento návod Vám pomůže s použitím Gitu během předmětu 4IZ278. **Použit
 - Mít nainstalovaný VS Code a Git, viz [https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/IDE-and-Git-installation](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/IDE-and-Git-installation)
 
 ### Setup
-1. Registrujte se na GitHub, pokud ještě nemáte účet -- [https://github.com/join](https://github.com/join). Zvolte si nějaké jednoduché a dobře zapamatovatelné uživatelské jméno.
+1. Registrujte se na GitHub, pokud ještě nemáte účet -- [https://github.com/join](https://github.com/join). Zvolte si nějaké jednoduché a dobře zapamatovatelné uživatelské jméno. Toto uivatelské jméno mi pošlete na e-mail s tím, že chcete využívat možnost feedback přes Pull Request.
 3. Otevřete příkazové okno CMD nebo PowerShell v domovském adresáři, např. v **`C:\Users\User\Projects\`**, 
     - tj. otevřete tuto složku, podržíte SHIFT, klikněte někam do prázdna pravou myškou a vyberete **Příkazové okno** nebo **PowerShell**. Tahle finta je hodně užitečná.
 4. **Naklonujte** si tento repozitář, 
