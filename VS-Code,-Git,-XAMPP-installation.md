@@ -27,7 +27,7 @@ Tento návod Vám pomůže s nastavením vývojového prostředí VS Code, webov
 
 
 ### Poznámky: 
-1. Pokud používáte vlastní PC, stáhněte si normálně instalačku VSCode z [https://code.visualstudio.com/download](https://code.visualstudio.com/download).
+1. Pokud používáte vlastní PC, stáhněte si instalačku VSCode z [https://code.visualstudio.com/download](https://code.visualstudio.com/download).
 2. Pokud používáte vlastní PC, stáhněte si instalačku Git z [https://git-scm.com/downloads](https://git-scm.com/downloads) a nainstalujte Git někam na disk **C:**, a pak je potřeba v tom nastavení nahradit odpovídajícími cestami k těmto souborům takto.
 ```js
 {
@@ -35,3 +35,4 @@ Tento návod Vám pomůže s nastavením vývojového prostředí VS Code, webov
     "git.path": "C:\\cesta\\ke\\slozce gitu\\bin\\git.exe"
 }
 ```
+3. Pokud používáte vlastní PC, stáhněte si instalačku XAMPP z [https://www.apachefriends.org/download.html](https://www.apachefriends.org/download.html).
