@@ -27,6 +27,8 @@ Tento návod Vám pomůže s nastavením vývojového prostředí VS Code, webov
 10. Vytvořte si odkaz na soubor **`D:\Users\XNAME\Programs\xampp\xampp-control.exe`** a dejte ho na plochu.
 11. Otevřete XAMPP Control Panel a u **Apache** klikněte na start. Pokud se Vám Apache nespustí, spusťte tento soubor **`D:\Users\XNAME\Programs\xampp\setup_xampp.bat`** a zkuste znovu.
 12. V Google Chrome zadejte url **`http://localhost`**, měla by se Vám zobrazit domovská stránka XAMPP.
+13. Otevřete složku **`D:\Users\XNAME\Programs\xampp\htdocs`** a zde smažte všechno.
+14. Vložte sem Váš první **`index.php`** soubor a v Google Chrome dejte F5.
 
 
 ### Poznámky: 
