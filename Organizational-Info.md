@@ -12,7 +12,7 @@
 
 ## Obsah předmětu + samostudium
 - viz https://4iz278.github.io
-- viz https://4iz278.github.io/cvicneni
+- viz https://4iz278.github.io/cviceni
 - PHP Crashcourse video tutorial https://youtu.be/7TF00hJI78Y
 - PHP Crashcourse video tutorial https://youtu.be/OK_JCtrrv-c
 - PHP Tutorial for MAC users https://www.youtube.com/watch?v=1gYtq1-f1Yk
