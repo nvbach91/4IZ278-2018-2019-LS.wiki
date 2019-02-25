@@ -46,9 +46,9 @@ sirotčince, ...),
   - Databáze bude MySQL
   - Backend v PHP musí být napsán s OOP přístupem (objektové programování) - kde to dává smysl
   - Projekt lze koncipovat jako RESTful API + samostatný AJAX frontend
-  - Lze používat frameworky, nástroje a knihovny jako Nette, Laravel, composer, ... (např. ke tvorbě REST API, routování, ...)
+  - Lze používat frameworky, nástroje a knihovny jako Nette, Laravel, CodeIgniter, Symphony, Zend, ... (např. ke tvorbě REST API, routování, ...)
   - Vhodná implementace návrhového vzoru
-  - Implementace uživatelských účtů a autentizace
+  - Implementace uživatelských účtů a autentizace + OAuth
   - CRUD operace
   - Implementace posílání e-mailu
   - SEO URL
