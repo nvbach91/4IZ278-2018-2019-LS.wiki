@@ -44,7 +44,7 @@ sirotčince, ...),
   - Frontend: HTML5, CSS3, JavaScript
   - Implementační jazyk backendu projektu bude PHP 7
   - Databáze bude MySQL
-  - Backend v PHP musí být napsán s OOP přístupem (objektové programování)
+  - Backend v PHP musí být napsán s OOP přístupem (objektové programování) - kde to dává smysl
   - Projekt lze koncipovat jako RESTful API + samostatný AJAX frontend
   - Lze používat frameworky, nástroje a knihovny jako Nette, Laravel, composer, ... (např. ke tvorbě REST API, routování, ...)
   - Vhodná implementace návrhového vzoru
