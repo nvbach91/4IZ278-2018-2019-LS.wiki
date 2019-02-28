@@ -17,3 +17,4 @@
 - [LAB01 2019-02-14 - Legacy of the Code](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/LAB01-20190214)
 - [LAB02 2019-02-21 - Return of the Jedi, uh... I mean Function](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/LAB02-20190221)
 - [LAB03 2019-02-28 - With great power comes great responsibility](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/LAB03-20190228)
+- [LAB04 2019-03-07 - File is the path to the dark site](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/LAB04-20190307)
