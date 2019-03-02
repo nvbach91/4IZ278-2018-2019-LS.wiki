@@ -7,7 +7,7 @@ abychom nemuseli pokaždé mačkat F5, nastavíme skript, který to udělá za n
 $reloader = new HotReloader(); 
 $reloader->init();
 ```
-2. Ve Vaších php zdrojácích vložte tento kód před končícím tagem `</body>`
+2. Ve Vaších php zdrojácích vložte tento kód před končícím tagem `</body>` (podle toho, kde se nachází daný skript)
 ```php
 <?php require "../hotreloader.php"; ?>
 ``` 
