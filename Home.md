@@ -19,3 +19,4 @@
 - [LAB03 2019-02-28 - With great power comes great responsibility](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/LAB03-20190228)
 - [LAB04 2019-03-07 - File is the path to the dark site](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/LAB04-20190307)
 - [LAB05 2019-03-14 - In Code We Thrust](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/LAB05-20190314)
+- [LAB06 2019-03-21 - To a great mind, nothing is little](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/LAB06-20190321)
