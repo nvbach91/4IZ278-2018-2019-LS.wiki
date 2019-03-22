@@ -32,7 +32,7 @@ sirotčince, ...),
   - **Analýza publikačních propojených dat**.
   - **Analýza dat z Wikidata nebo DBPedia**.
   - **Annotace textu s použitím NLP + sémantických technologií**, např. [https://www.dbpedia-spotlight.org/demo/](https://www.dbpedia-spotlight.org/demo/)
-- Semestrálka musí být vypracována bez jakýchkoliv šablon (vyjma frameworků), tj. veškeré funkcionality musí být naimplementovány jeho řešiteli.
+- Semestrálka musí být vypracována bez jakýchkoliv funkčních šablon (vyjma PHP frameworků, Bootstrap, jQuery lze použít), tj. veškeré funkcionality musí být naimplementovány jeho řešiteli.
 - Doporučení pro samostatnou práci:
   - Nadefinujte si seznam funkčních požadavků a celkovou architekturu projektu.
   - Udělejte rozpad projektu na jednotlivé tasky a deadliny a pokuste se je dodržet.
