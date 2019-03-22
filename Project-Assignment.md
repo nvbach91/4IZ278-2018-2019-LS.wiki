@@ -52,3 +52,7 @@ sirotčince, ...),
   - CRUD operace
   - Implementace posílání e-mailu
   - SEO URL
+
+> Pozn. V případě, že autor projektu při obhajobě nebude schopen adekvátně reagovat na otázky vyučujícího, má
+vyučující právo dle svého uvážení snížit počet bodů z jednotlivých kategorií až na 0, a to i v případě,
+že se bude jednat o kvalitní projekt. 
