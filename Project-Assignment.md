@@ -1,6 +1,6 @@
 # Info k semestrálkám
 - Semestrálky vypracujte vždy samostatně.
-- Podrobný popis návrhu projektu (1-2 strany A4) zašlete do konce 10. cvičení.
+- Podrobný popis návrhu projektu (1-2 strany A4, včetně konceptuálního návrhu databáze) zašlete do konce 10. cvičení.
 - Doporučená "komerčnější" témata:
   - **E-shop** (auta, elektro, výpočetní technika, stavebniny, zahradnictví, knihkupectví, hudebniny, sportovní pomůcky, nábytek, oblečení, ...),
   - **Prodej vstupenek na veřejné události** (koncerty, divadla, semináře, konference, festivaly, zápasy, ...),
