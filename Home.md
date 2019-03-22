@@ -2,7 +2,7 @@
 
 ## Obecné info
 - [Oficiální stránky předmětu](http://4iz278.github.io/)
-- [Organizační věci](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/Organizational-Info)
+- [Organizační věci](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/Organizing-Info)
 
 ## Návody
 - [VS Code, Git, XAMPP installation](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/VS-Code,-Git,-XAMPP-installation)
