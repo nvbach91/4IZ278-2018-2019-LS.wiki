@@ -54,6 +54,6 @@ sirotčince, ...),
   - Implementace posílání e-mailu
   - SEO URL
 
-> Pozn. V případě, že autor projektu při obhajobě nebude schopen adekvátně reagovat na otázky vyučujícího, má
+> Pozn. Obhajoby projektů proběhnou ve zkouškovém období. Na konkrétní termíny obhajob se studenti přihlášejí skze InSIS. V případě, že autor projektu při obhajobě nebude schopen adekvátně reagovat na otázky vyučujícího, má
 vyučující právo dle svého uvážení snížit počet bodů z jednotlivých kategorií až na 0, a to i v případě,
 že se bude jednat o kvalitní projekt. 
