@@ -14,6 +14,7 @@ sirotčince, ...),
   - **Prodej jízdenek** na vlak + jízdní řád,
   - **Hypoteční banky a pojišťovny**,
   - **Elektronické bankovnictví**,
+  - **Vyhledávání vzdělávání** - kurzy, školy, univerzity, ...
   - ... koho něco dalšího napadne dejte mi vědět
 - Doporučená herní témata:
   - **Šachy, Go, Xiangqi, Shogi** online
