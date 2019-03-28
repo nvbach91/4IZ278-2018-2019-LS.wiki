@@ -11,7 +11,7 @@
   - **Dobročinné aktivity** (podpora chudoby, nezaměstnanosti, přírodní katastrofy, bezdomovectví, 
 sirotčince, ...),
   - **Sledování politických událostí** (podle státu) v podobě fóra nebo příspěvků,
-  - **Prodej jízdenek**,
+  - **Prodej jízdenek** na vlak + jízdní řád,
   - **Hypoteční banky a pojišťovny**,
   - **Elektronické bankovnictví**,
   - ... koho něco dalšího napadne dejte mi vědět
