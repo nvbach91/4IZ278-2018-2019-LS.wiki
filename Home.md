@@ -21,3 +21,4 @@
 - [LAB05 2019-03-14 - In Code We Thrust](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/LAB05-20190314)
 - [LAB06 2019-03-21 - To a great mind, nothing is little](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/LAB06-20190321)
 - [LAB07 2019-03-28 - I am a brain, Watson. The rest of me is a mere appendix](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/LAB07-20190328)
+- [LAB04 2019-04-04 - ...](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/LAB08-20190404)
