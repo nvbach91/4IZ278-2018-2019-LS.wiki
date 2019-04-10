@@ -11,6 +11,7 @@
 - nebo v Pull Request
 
 ## Obsah předmětu + samostudium
+- stránky cvičení, které najdete v menu napravo (LAB01, LAB02, ...)
 - viz https://4iz278.github.io
 - viz https://4iz278.github.io/cviceni
 - PHP Crashcourse video tutorial https://youtu.be/7TF00hJI78Y
