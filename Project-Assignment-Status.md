@@ -1,8 +1,10 @@
 # Student assignment proposal status
-
+Status codes
 - 0 = Not submitted
 - 1 = Submitted, pending for approval
 - 2 = Approved
+
+Submission deadline: 18.04.2019 23:59
 
 | ID     | Topic | Status | ID     | Topic    | Status |
 |--------|-------|--------|--------|----------|--------|
