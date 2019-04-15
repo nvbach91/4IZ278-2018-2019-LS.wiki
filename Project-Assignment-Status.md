@@ -13,7 +13,7 @@
 | jusm00 |       | 0      | dufa00 | Dating   | 1      |
 | kouo00 |       | 0      | hovp01 |          | 0      |
 | koza02 |       | 0      | hruj02 |          | 0      |
-| pfej00 |       | 0      | jeda00 |          | 0      |
+| pfej00 |       | 0      | jeda00 |          | 1      |
 | plad02 |       | 0      | kard06 |          | 0      |
 | rend00 |       | 0      | khur00 |          | 0      |
 | ronr00 |       | 0      | klei00 | Bookshop | 2      |
@@ -28,6 +28,6 @@
 | vetp00 |       | 0      | svuj00 |          | 0      |
 | vojd00 |       | 0      | umam00 |          | 0      |
 | vorj00 |       | 0      | vnod00 |          | 0      |
-| vybp01 |       | 0      | zart00 |          | 0      |
+| vybp01 |       | 1      | zart00 |          | 0      |
 |        |       |        | zemp02 |          | 0      |
 |        |       |        | zemk05 |          | 0      |
