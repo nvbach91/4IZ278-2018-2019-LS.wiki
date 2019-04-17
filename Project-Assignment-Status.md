@@ -1,6 +1,6 @@
 Assignment proposal submission status
 - 0 - not submitted
-- 1 - submitted, waiting for approval
+- 1 - submitted, in discussion, waiting for approval
 - 2 - approved
 
 | ID     | Topic   | Status | ID     | Topic       | Status |
