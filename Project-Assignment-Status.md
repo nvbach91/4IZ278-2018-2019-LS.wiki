@@ -6,7 +6,7 @@ Assignment proposal submission status
 | ID     | Topic   | Status | ID     | Topic    | Status |
 |--------|---------|--------|--------|----------|--------|
 | blaf01 |         | 0      | cerm20 |          | 0      |
-| dixs00 |         | 0      | douk02 |          | 0      |
+| dixs00 |         | 0      | douk02 | Birds    | 1      |
 | jusm00 |         | 0      | dufa00 | Dating   | 1      |
 | kouo00 |         | 0      | hovp01 |          | 0      |
 | koza02 |         | 0      | hruj02 |          | 0      |
