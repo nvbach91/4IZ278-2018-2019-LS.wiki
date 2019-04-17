@@ -21,7 +21,7 @@ Assignment proposal submission status
 | toka02 |         | 0      | stoo02 |          | 0      |
 | vala18 |         | 0      | strv06 |          | 0      |
 | vase03 |         | 0      | slem04 |          | 0      |
-| velo01 |         | 0      | strf03 | BandCamp | 1      |
+| velo01 | GTA5    | 1      | strf03 | BandCamp | 1      |
 | vetp00 |         | 0      | svuj00 |          | 0      |
 | vojd00 |         | 0      | umam00 |          | 0      |
 | vorj00 | Holiday | 2      | vnod00 |          | 0      |
