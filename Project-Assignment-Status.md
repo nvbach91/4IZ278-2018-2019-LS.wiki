@@ -10,7 +10,7 @@ Assignment proposal submission status
 | jusm00 |         | 0      | dufa00 | Blindates   | 1      |
 | kouo00 |         | 0      | hovp01 |             | 0      |
 | koza02 |         | 0      | hruj02 |             | 0      |
-| pfej00 |         | 0      | jeda00 | Twitter     | 1      |
+| pfej00 |         | 0      | jeda00 | Twitter     | 2      |
 | plad02 |         | 0      | kard06 |             | 0      |
 | rend00 |         | 0      | khur00 |             | 0      |
 | ronr00 |         | 0      | klei00 | Bookshop    | 2      |
