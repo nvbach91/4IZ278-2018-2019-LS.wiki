@@ -25,6 +25,6 @@ Assignment proposal submission status
 | vetp00 |         | 0      | svuj00 |          | 0      |
 | vojd00 |         | 0      | umam00 |          | 0      |
 | vorj00 | Holiday | 2      | vnod00 |          | 0      |
-| vybp01 | Kitchen | 1      | zart00 |          | 0      |
+| vybp01 | Kitchen | 1      | zart00 | Doodle   | 1      |
 |        |         |        | zemp02 | Kindle   | 1      |
 |        |         |        | zemk05 |          | 0      |
