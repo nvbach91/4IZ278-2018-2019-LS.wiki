@@ -1,3 +1,8 @@
+Assignment proposal submission status
+- 0 - not submitted
+- 1 - submitted, waiting for approval
+- 2 - approved
+
 | ID     | Topic   | Status | ID     | Topic    | Status |
 |--------|---------|--------|--------|----------|--------|
 | blaf01 |         | 0      | cerm20 |          | 0      |
