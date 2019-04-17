@@ -24,7 +24,7 @@ Assignment proposal submission status
 | velo01 |         | 0      | strf03 |          | 0      |
 | vetp00 |         | 0      | svuj00 |          | 0      |
 | vojd00 |         | 0      | umam00 |          | 0      |
-| vorj00 |         | 0      | vnod00 |          | 0      |
+| vorj00 | Holiday | 2      | vnod00 |          | 0      |
 | vybp01 | Kitchen | 1      | zart00 |          | 0      |
 |        |         |        | zemp02 |          | 0      |
 |        |         |        | zemk05 |          | 0      |
