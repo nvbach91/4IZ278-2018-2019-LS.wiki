@@ -1,6 +1,6 @@
 # Info k semestrálkám
 - Semestrálky vypracujte vždy samostatně.
-- Podrobný popis návrhu projektu (1-2 strany A4 v PDF, **včetně aplikační architektury a konceptuálního návrhu databáze**) zašlete do konce 10. cvičení.
+- Podrobný popis návrhu projektu (1-2 strany A4 v PDF, **včetně znázornění aplikační architektury a konceptuálního návrhu - relační schématu databáze**) zašlete do konce 10. cvičení.
   - **deadline pro zaslání návrhu je 18. dubna 2019**
 - Doporučená "komerčnější" témata:
   - **E-shop** (auta, elektro, výpočetní technika, stavebniny, zahradnictví, knihkupectví, hudebniny, sportovní pomůcky, nábytek, oblečení, ...),
@@ -55,6 +55,6 @@ sirotčince, ...),
   - Implementace posílání e-mailu
   - SEO URL
 
-> Pozn. Obhajoby projektů proběhnou ve zkouškovém období. Na konkrétní termíny obhajob se studenti přihlášejí skze InSIS. V případě, že autor projektu při obhajobě nebude schopen adekvátně reagovat na otázky vyučujícího, má
+> Pozn. Obhajoby projektů proběhnou ve zkouškovém období. Na konkrétní termíny obhajob se studenti přihlášejí skze studijní informační systém. V případě, že autor projektu při obhajobě nebude schopen adekvátně reagovat na otázky vyučujícího, má
 vyučující právo dle svého uvážení snížit počet bodů z jednotlivých kategorií až na 0, a to i v případě,
 že se bude jednat o kvalitní projekt. 
