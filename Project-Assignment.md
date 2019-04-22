@@ -1,6 +1,6 @@
 # Info k semestrálkám
 - Semestrálky vypracujte vždy samostatně.
-- Podrobný popis návrhu projektu (1-2 strany A4, **včetně aplikační architektury a konceptuálního návrhu databáze**) zašlete do konce 10. cvičení.
+- Podrobný popis návrhu projektu (1-2 strany A4 v PDF, **včetně aplikační architektury a konceptuálního návrhu databáze**) zašlete do konce 10. cvičení.
   - **deadline pro zaslání návrhu je 18. dubna 2019**
 - Doporučená "komerčnější" témata:
   - **E-shop** (auta, elektro, výpočetní technika, stavebniny, zahradnictví, knihkupectví, hudebniny, sportovní pomůcky, nábytek, oblečení, ...),
