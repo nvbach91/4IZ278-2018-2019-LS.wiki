@@ -15,8 +15,8 @@ Assignment proposal submission status
 | rend00 | HUGO BOSS   | 1      | khur00 | MangaShop    | 1      |
 | ronr00 | FruityLoops | 1      | klei00 | Bookshop     | 2      |
 | shua00 | CandyShop   | 1      | kocj06 | JustGame     | 1      |
-| stam14 | Forum       | 1      | mrap02 | Datart       | 1      |
-| svej04 | FitFactory  | 1      | ridl00 |              | -10    |
+| stam14 | Forum       | 1      | mrap02 | Datart       | 2      |
+| svej04 | FitFactory  | 1      | ridl00 | VSEVED       | 1      |
 | tems00 | AutoBazaar  | 1      | savd01 |              | -10    |
 | toka02 | USAuto      | 1      | stoo02 | Tatra        | 1      |
 | vala18 | Biomed      | 1      | strv06 | Footware     | 2      |
