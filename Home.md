@@ -25,3 +25,4 @@
 - [LAB07 2019-03-28 - I am a brain, Watson. The rest of me is a mere appendix](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/LAB07-20190328)
 - [LAB08 2019-04-04 - There is nothing more deceptive than an obvious fact](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/LAB08-20190404)
 - [LAB09 2019-04-11 - What one man can invent, another can discover](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/LAB09-20190411)
+- [LAB09 2019-04-11 - Such pattern, much intel, wow!](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/LAB12-20190502)
