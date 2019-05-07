@@ -9,7 +9,7 @@ Assignment proposal submission status
 | dixs00 | Lecteur     | 1      | douk02 | BirdNest     | 2      |
 | jusm00 | Steaming    | 2      | dufa00 | Blindates    | 1      |
 | kouo00 | Hotelmania  | 1      | hovp01 | TicketPro    | 2      |
-| koza02 | Craftsmen   | 1      | hruj02 |              | -10    |
+| koza02 | Craftsmen   | 2      | hruj02 |              | -10    |
 | pfej00 | FlowMusic   | 2      | jeda00 | Twitter      | 2      |
 | plad02 | StockPic    | 1      | kard06 | OnlineBazar  | 2      |
 | rend00 | HUGO BOSS   | 1      | khur00 | MangaShop    | 1      |
@@ -17,8 +17,8 @@ Assignment proposal submission status
 | shua00 | CandyShop   | 2      | kocj06 | JustGame     | 1      |
 | stam14 | Forum       | 1      | mrap02 | Datart       | 2      |
 | svej04 | FitFactory  | 2      | ridl00 | VSEVED       | 1      |
-| tems00 | AutoBazaar  | 1      | savd01 |              | -10    |
-| toka02 | USAuto      | 2      | stoo02 | Tatra        | 1      |
+| tems00 | AutoBazaar  | 2      | savd01 |              | -10    |
+| toka02 | USAuto      | 2      | stoo02 | Tatra        | 2      |
 | vala18 | Biomed      | 1      | strv06 | Footware     | 2      |
 | vase03 | PCShop      | 1      | slem04 | CinemaCity   | 1      |
 | velo01 | GTA5        | 2      | strf03 | BandCamp     | 2      |
