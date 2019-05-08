@@ -20,7 +20,7 @@ Assignment proposal submission status
 | tems00 | AutoBazaar  | 2      | savd01 |              | -10    |
 | toka02 | USAuto      | 2      | stoo02 | Tatra        | 2      |
 | vala18 | Biomed      | 1      | strv06 | Footware     | 2      |
-| vase03 | PCShop      | 1      | slem04 | CinemaCity   | 1      |
+| vase03 | PCShop      | 1      | slem04 | CinemaCity   | 2      |
 | velo01 | GTA5        | 2      | strf03 | BandCamp     | 2      |
 | vetp00 | LanParty    | 1      | svuj00 | Petshop      | 1      |
 | vojd00 | Magic       | 1      | umam00 | ArtClub      | 1      |
