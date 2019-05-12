@@ -14,7 +14,7 @@ Assignment proposal submission status
 | plad02 | StockPic    | 1      | kard06 | OnlineBazar  | 2      |
 | rend00 | HUGO BOSS   | 1      | khur00 | MangaShop    | 1      |
 | ronr00 | FruityLoops | 1      | klei00 | Bookshop     | 2      |
-| shua00 | CandyShop   | 2      | kocj06 | JustGame     | 1      |
+| shua00 | CandyShop   | 2      | kocj06 | JustGame     | 2      |
 | stam14 | Forum       | 1      | mrap02 | Datart       | 2      |
 | svej04 | FitFactory  | 2      | ridl00 | VSEVED       | 1      |
 | tems00 | AutoBazaar  | 2      | savd01 |              | -10    |
