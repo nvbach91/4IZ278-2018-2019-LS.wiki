@@ -27,3 +27,7 @@
 - [LAB09 2019-04-11 - What one man can invent, another can discover](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/LAB09-20190411)
 - [LAB12 2019-05-02 - Such pattern, much intel, wow!](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/LAB12-20190502)
 - [LAB13 2019-05-09 - It Ain't Over 'til It's Over](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/LAB13-20190509)
+
+## Semestrální práce
+- zadání viz [Project assignment](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/Project-Assignment)
+- termíny objahob viz InSIS
