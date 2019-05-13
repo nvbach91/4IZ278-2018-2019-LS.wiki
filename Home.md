@@ -29,5 +29,5 @@
 - [LAB13 2019-05-09 - It Ain't Over 'til It's Over](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/LAB13-20190509)
 
 ## Semestrální práce
-- zadání viz [Project assignment](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/Project-Assignment)
+- zadání viz [Project assignment](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/Project-Assignment) a [Project Assignment Status](https://github.com/nvbach91/4IZ278-2018-2019-LS/wiki/Project-Assignment-Status)
 - termíny objahob viz InSIS
