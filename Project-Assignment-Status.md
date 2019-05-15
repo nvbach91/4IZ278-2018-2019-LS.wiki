@@ -23,7 +23,7 @@ Assignment proposal submission status
 | vase03 | PCShop      | 1      | slem04 | CinemaCity   | 2      |
 | velo01 | GTA5        | 2      | strf03 | BandCamp     | 2      |
 | vetp00 | LanParty    | 1      | svuj00 | Petshop      | 1      |
-| vojd00 | Magic       | 1      | umam00 | ArtClub      | 1      |
+| vojd00 | Magic       | 2      | umam00 | ArtClub      | 1      |
 | vorj00 | Holiday     | 2      | vnod00 | PhoneFix     | 2      |
 | vybp01 | Kitchen     | 2      | zart00 | Doodle       | 2      |
 |        |             |        | zemp02 | Kindle       | 2      |
