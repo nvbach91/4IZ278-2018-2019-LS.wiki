@@ -12,7 +12,7 @@ Assignment proposal submission status
 | koza02 | Craftsmen   | 2      | hruj02 |              | -10    |
 | pfej00 | FlowMusic   | 2      | jeda00 | Twitter      | 2      |
 | plad02 | StockPic    | 1      | kard06 | OnlineBazar  | 2      |
-| rend00 | HUGO BOSS   | 1      | khur00 | MangaShop    | 1      |
+| rend00 | HUGO BOSS   | 1      | khur00 | MangaShop    | 2      |
 | ronr00 | FruityLoops | 1      | klei00 | Bookshop     | 2      |
 | shua00 | CandyShop   | 2      | kocj06 | JustGame     | 2      |
 | stam14 | Forum       | 1      | mrap02 | Datart       | 2      |
