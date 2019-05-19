@@ -9,7 +9,7 @@ Assignment proposal submission status
 | dixs00 | Lecteur     | 1      | douk02 | BirdNest     | 2      |
 | jusm00 | Steaming    | 2      | dufa00 | Blindates    | 1      |
 | kouo00 | Hotelmania  | 2      | hovp01 | TicketPro    | 2      |
-| koza02 | Craftsmen   | 2      | hruj02 |              | -10    |
+| koza02 | Craftsmen   | 2      | hruj02 | Gameshop     | -10    |
 | pfej00 | FlowMusic   | 2      | jeda00 | Twitter      | 2      |
 | plad02 | StockPic    | 1      | kard06 | OnlineBazar  | 2      |
 | rend00 | HUGO BOSS   | 1      | khur00 | MangaShop    | 2      |
