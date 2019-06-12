@@ -7,7 +7,7 @@ Assignment proposal submission status
 |--------|-------------|--------|--------|--------------|--------|
 | blaf01 | McDonalds   | 2      | cerm20 | LetsAnnotate | 2      |
 | dixs00 | Lecteur     | 1      | douk02 | BirdNest     | 2      |
-| jusm00 | Steaming    | 2      | dufa00 | Blindates    | 1      |
+| jusm00 | Steaming    | 2      | dufa00 | Blindates    | 2      |
 | kouo00 | Hotelmania  | 2      | hovp01 | TicketPro    | 2      |
 | koza02 | Craftsmen   | 2      | hruj02 | Gameshop     | -10    |
 | pfej00 | FlowMusic   | 2      | jeda00 | Twitter      | 2      |
